@@ -1,14 +1,5 @@
-# Eswatini / Swaziland custom-domain cutover
+# Eswatini / Swaziland custom-domain status
 
-Configured GitHub Pages CNAME: `www.skunkworks.sz`. This PR aligns the homepage canonical, Open Graph URL, JSON-LD and sitemap/robots to that *existing* CNAME. The approved Skunkworks **Swaziland** wordmark remains intact.
+The current configured GitHub Pages CNAME is `www.skunkworkssz.com`. On 2026-12-17 that HTTPS endpoint returned HTTP 200 with the Swaziland wordmark; the GitHub Pages alias redirected there. `www.skunkworks.sz` failed DNS resolution. Canonical, Open Graph, JSON-LD, sitemap and robots must reference the currently reachable primary `https://www.skunkworkssz.com/`.
 
-## Do not merge until all release gates pass
-- [ ] Domain owner confirms `www.skunkworks.sz` is the approved primary.
-- [ ] Authoritative DNS `www.skunkworks.sz CNAME skunkworks-swaziland.github.io` resolves publicly; no wildcard or conflicting records.
-- [ ] Domain verified against `skunkworks-swaziland` organisation in GitHub Pages security controls.
-- [ ] GitHub Pages Settings → Pages → Custom domain displays `www.skunkworks.sz`.
-- [ ] HTTPS certificate issued and **Enforce HTTPS** available/enabled.
-- [ ] A real `https://www.skunkworks.sz/` HTTP 200 page displays the Swaziland country wordmark and CSS.
-- [ ] Update `skunkworks-africa/theme/countries.json` canonical in a coordinated release, then rerun cross-country smoke checks.
-
-This PR is intentionally a **DNS-gated draft**. Publishing the new canonical before DNS works would advertise an inaccessible destination. No change to the CNAME itself is needed.
+Do not change the current CNAME for this correction. If `www.skunkworks.sz` is approved as a future primary, confirm domain ownership, authoritative DNS, GitHub organisation domain verification, Pages custom domain binding, HTTPS and a real 200 response before coordinating the cutover and registry change. Preserve the existing site and the approved Swaziland wordmark. No DNS changes were made during this correction.
